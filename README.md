@@ -63,8 +63,6 @@
 
 ## What It Does Exactly
 
-![Pipeline Graphic](pipeline_graphic.png)
-
 ### submit_all.sh
 - **0_demultiplexer.sh** - Demultiplexing will be done if specified
 - **1_process_fastqs.sh** - For each sample, a job will be run to do the following:
@@ -81,7 +79,6 @@
 - Consolidate alignment metrics and kraken2 results
 - Create json jtree files from kraken2 report outputs
 - Process consolidated metrics and create figures
-
 
 ## Resources
 - How do I create a database for BLASTing?

@@ -80,6 +80,7 @@
 - Create json jtree files from kraken2 report outputs
 - Process consolidated metrics and create figures
 
+
 ## Resources
 - How do I create a database for BLASTing?
     - Download NCBI database fasta files using a command like this:
